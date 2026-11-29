@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # Which skill
 
-Nobody remembers twenty skills, so ask.
+Nobody remembers twenty-one skills, so ask.
 
 **Before claiming what a skill does, or recommending a step be skipped, read that skill's
 SKILL.md.** The summaries below are for orientation. They go stale; the skills do not.
@@ -43,6 +43,10 @@ on-ramps merge onto it. Everything else is standalone.
    Running only the first leaves a well-structured screen that looks unfinished. Running
    only the second polishes something that may not have needed to exist. Neither needs
    invoking by hand.
+
+   The words on that surface go through **`ui-copy`**: labels and headers as names,
+   statuses from a closed set, messages that say what to do next, and no claim the code
+   does not back.
 
 4. **`code-quality`** reviews the diff on five axes before it goes anywhere, with the
    mutation check on the tests. For anything touching auth, permissions, money, data loss
@@ -94,6 +98,8 @@ These run beneath the others rather than beside them.
 | A new screen, flow or component | `design-engineering`, then `attention-to-detail` |
 | It works, but it looks unfinished | `attention-to-detail` |
 | It looks fine, but the structure is wrong | `design-engineering` |
+| Labels, statuses, errors or empty states read wrong | `ui-copy` |
+| The product sounds like its landing page | `ui-copy` |
 | Anything in Dart or Flutter | `flutter-riverpod-mvvm` |
 | A diff to review before merge | `code-quality` |
 | Auth, permissions, money, concurrency | `crucible`, then `security-review` |
