@@ -115,24 +115,20 @@ to stress a screen with worst-case data before shipping it.
 
 ## 4. Words are part of the design
 
-Copy is not something written afterwards to fill the boxes.
+Copy is not something written afterwards to fill the boxes. Decide it with the structure,
+because a label that needs a sentence usually means the field is wrong.
 
-- **A button label starts with a verb** naming the action. "Send", "Save draft", "Delete
-  project". Never "OK" or "Let's go".
+- **Names are names, messages are sentences.** Labels, headers, statuses, buttons and
+  tabs are terse nouns or verbs. Helper text, errors and empty states are plain
+  sentences that say what happened and what to do.
 - **An error says how to fix it, beside the thing that failed.** Not at the top of the
   page, not after the form is submitted again.
-- **Link text makes sense out of context**, because screen-reader users navigate by a list
-  of links. "Read the billing docs", never "Click here", and never two bare "Learn more"
-  on one page.
-- **A toggle is labelled for its on state.** "Send read receipts", so the off state is
-  inferable. "Don't send read receipts" makes the off position a double negative.
 - **One voice and one vocabulary.** If it is Archive in the menu it is not "Move to
-  storage" in the toast. Tone flexes with the stakes: warm for empty states and
-  onboarding, neutral for settings, plain and calm for errors, serious for anything about
-  data loss.
-- **Build strings whole**, with placeholders and the locale's plural rules. A sentence
-  assembled from fragments around a variable cannot be translated, because word order
-  changes.
+  storage" in the toast.
+
+Writing and reviewing the words themselves belongs to `ui-copy`: the form of every
+element type, status sets, error and confirmation patterns, abbreviations, plurals, and
+the search patterns for finding bad copy in code.
 
 ## 5. Should it move at all
 
@@ -215,4 +211,4 @@ Approving coverage that was not inspected is worse than reporting the gap.
 | `references/color-and-theme.md` | Tokens, the status palette, dark mode, charts, contrast |
 | `references/accessibility.md` | Focus, keyboard paths, accessible names, announcements, zoom, reduced motion |
 
-For the finishing pass, use the `attention-to-detail` skill.
+For the finishing pass, use the `attention-to-detail` skill. For the words, use `ui-copy`.
