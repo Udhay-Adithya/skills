@@ -148,3 +148,12 @@ are design; the radius, the easing curve and the icon stroke are detail. Hit are
 awkwardly across it and are split deliberately: the 24x24 WCAG requirement is design, the
 44x44 craft target and the collision rules are detail, and each file points at the other
 rather than restating it.
+
+`ui-copy` is my own as well, and copies no text. It takes the interface patterns from
+`better-writing` in the jakubkrehel set (verb-first buttons, on-state toggles, errors that
+say how to fix, undo over confirmation, whole strings with locale plurals) and three ideas
+from [forjd/better-writing](https://github.com/forjd/better-writing), an MIT prose skill:
+never inventing a fact to make copy sound concrete, requiring every edit to name the
+failure it fixes, and a false-positive list so correct wording survives a review. What it
+adds is the split those lack: names and sentences as two registers with different rules,
+closed status sets, and keeping marketing voice out of a work tool.
