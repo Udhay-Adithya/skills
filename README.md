@@ -34,7 +34,7 @@ npx skills update -g -y
 
 ## What is in here
 
-Twenty skills. `which-skill` is the router: ask it and it names the flow to take.
+Twenty-one skills. `which-skill` is the router: ask it and it names the flow to take.
 
 ### Building
 
@@ -42,6 +42,7 @@ Twenty skills. `which-skill` is the router: ask it and it names the flow to take
 | --- | --- |
 | `design-engineering` | What goes on the screen: hierarchy, grouping, reading order, every state including the empty and the broken one, the copy, and whether it works by keyboard. Reads the project's design system first, then hands the finishing pass over |
 | `attention-to-detail` | The finishing pass: concentric radii, optical alignment, spacing, shadows against borders, typography rendering, tabular figures, icon weight, hit areas, press feedback, and the exact easing and duration of every animation |
+| `ui-copy` | The words in a work tool: labels and headers as terse names, statuses from a closed set, verb-first buttons, errors that say what to do next, no marketing voice inside the product, and nothing that describes behaviour the code does not have |
 | `flutter-riverpod-mvvm` | Flutter architecture: four layers per feature, `Either<Failure, T>` out of repositories, a sealed failure hierarchy, exhaustive four-state UI, no service locator |
 | `spec-first` | A gated spec before any code: assumptions surfaced, vague requirements reframed as testable criteria, a hard stop before planning |
 | `release` | Deriving a semver bump from the Conventional Commits in a tag range, then landing it as its own commit |
@@ -89,7 +90,8 @@ Type a slash and the name:
 Anything after the name is passed through as arguments. Explicit invocation is rarely
 necessary: each skill's `description` carries its trigger phrases, so a plain request
 reaches the right one. "Cut a release" finds `release`, "this screen feels off" finds
-`design-engineering`, "watch the PR" finds `vigil`.
+`design-engineering`, "this label reads like marketing" finds `ui-copy`, "watch the PR"
+finds `vigil`.
 
 Two are invocation-only, because they route rather than act: `which-skill` and anything
 that would otherwise fire on every turn.
